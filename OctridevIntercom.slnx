@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OctridevIntercom/OctridevIntercom.csproj" />
+    <Project Path="src/OctridevIntercom.Cli/OctridevIntercom.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OctridevIntercom.Tests/OctridevIntercom.Tests.csproj" />
+  </Folder>
+</Solution>
